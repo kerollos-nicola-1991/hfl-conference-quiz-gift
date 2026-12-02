@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+:root {
+  --hfl-blue: #1d6fb8;
+  --hfl-green: #1d7d3a;
+  --hfl-teal: #166f7b;
+}
+
+body {
+  background: linear-gradient(160deg, #f0f6fc 0%, #ffffff 48%, #f1f9f4 100%);
+  min-height: 100vh;
+  color: #0f172a;
+}
